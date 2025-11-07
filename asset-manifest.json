@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/coursera-react-basic-class-project-revamped/static/css/main.d606fa97.css",
+    "main.js": "/coursera-react-basic-class-project-revamped/static/js/main.6da3e8f1.js",
+    "index.html": "/coursera-react-basic-class-project-revamped/index.html",
+    "main.d606fa97.css.map": "/coursera-react-basic-class-project-revamped/static/css/main.d606fa97.css.map",
+    "main.6da3e8f1.js.map": "/coursera-react-basic-class-project-revamped/static/js/main.6da3e8f1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d606fa97.css",
+    "static/js/main.6da3e8f1.js"
+  ]
+}
