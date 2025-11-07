@@ -1,0 +1,79 @@
+* {
+    font-family: sans-serif;
+}
+
+.container {
+  position: relative;
+  min-width: 300px;
+  min-height: 400px;
+  width: 400px;
+  border-radius: 20px;
+  background-color: floralwhite;
+  box-shadow: 25px 25px 75px rgba(0, 0, 0, 0.25);
+  padding: 20px 20px 20px 20px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.container h1 {
+  color: #333;
+  font-weight: bold;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px;
+  grid-template-rows: auto;
+}
+
+.calculator input, button {
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.calculator label {
+  color: #333;
+}
+
+.calculator button {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.calculator button {
+  border: 1px solid gray;
+  background: whitesmoke;
+  margin: 5px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.calculator button:hover {
+  cursor: pointer;
+}
+
+.calculator button:active {
+  background: gray;
+  color: white;
+}
+
+
+.calculator .value {
+  position: relative;
+  grid-column: span 4;
+}
+
+.calculator .clear {
+  background-color: tomato;
+  color: white;
+}
+
+.calculator .plus {
+    grid-row: span 2;
+}
+
+.calculator .equal {
+  background-color: cornflowerblue;
+  color: white;
+}
